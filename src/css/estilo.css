@@ -1,0 +1,449 @@
+/* ==========================================================================
+   Ponto Eletrônico - Premium Design System (Plus Jakarta Sans & Glassmorphism)
+   ========================================================================== */
+
+:root {
+    --font-primary: 'Plus Jakarta Sans', sans-serif;
+    
+    /* Cores do Sistema */
+    --bg-app: #f8fafc;
+    --bg-card: #ffffff;
+    --border-color: #e2e8f0;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    
+    /* Estados */
+    --primary: #4f46e5;      /* Indigo */
+    --primary-hover: #4338ca;
+    
+    --success: #10b981;      /* Emerald */
+    --success-bg: #ecfdf5;
+    --success-border: #a7f3d0;
+    --success-text: #065f46;
+    
+    --danger: #ef4444;       /* Rose */
+    --danger-bg: #fef2f2;
+    --danger-border: #fca5a5;
+    --danger-text: #991b1b;
+    
+    --warning: #f59e0b;      /* Amber */
+    --warning-bg: #fffbeb;
+    --warning-border: #fde68a;
+    --warning-text: #92400e;
+    
+    --neutral-grey: #64748b;
+    --neutral-grey-bg: #f1f5f9;
+
+    /* Sombras & Efeitos */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.08);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-premium: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: var(--font-primary);
+}
+
+body { 
+    background-color: var(--bg-app); 
+    color: var(--text-main); 
+    padding: 20px 15px 40px 15px; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container { 
+    max-width: 750px; 
+    width: 100%;
+    margin: 0 auto; 
+}
+
+/* Header */
+header { 
+    text-align: center; 
+    margin-bottom: 24px;
+    padding: 10px 0;
+}
+
+header h1 { 
+    font-size: 28px; 
+    font-weight: 800; 
+    color: var(--text-main);
+    letter-spacing: -0.025em;
+    background: linear-gradient(135deg, #0f172a 0%, #4f46e5 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin-bottom: 6px;
+}
+
+header p { 
+    color: var(--text-muted); 
+    font-size: 14px; 
+    font-weight: 500;
+}
+
+/* Cards */
+.card { 
+    background: var(--bg-card); 
+    border: 1px solid var(--border-color); 
+    border-radius: 16px; 
+    padding: 24px; 
+    margin-bottom: 20px; 
+    box-shadow: var(--shadow-md); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+.text-center { 
+    text-align: center; 
+}
+
+.small { 
+    font-size: 13px; 
+}
+
+.text-muted { 
+    color: var(--text-muted); 
+}
+
+.fw-bold { 
+    font-weight: 700; 
+}
+
+/* Data / Hora Digital */
+#txt-data-hora { 
+    margin-bottom: 18px; 
+    font-size: 20px;
+    font-weight: 700; 
+    color: var(--primary); 
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.05em;
+    text-shadow: 0 1px 2px rgba(79, 70, 229, 0.05);
+}
+
+/* Botões */
+.btn-registrar { 
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #fff; 
+    border: none; 
+    border-radius: 12px; 
+    width: 100%; 
+    padding: 16px; 
+    font-size: 16px; 
+    font-weight: 700; 
+    letter-spacing: 0.02em;
+    cursor: pointer; 
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+.btn-registrar:hover { 
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.btn-registrar:active {
+    transform: scale(0.98);
+}
+
+.btn-exportar { 
+    background-color: transparent; 
+    color: var(--text-muted); 
+    border: 1.5px solid var(--border-color); 
+    border-radius: 10px; 
+    width: 100%; 
+    padding: 12px; 
+    font-size: 14px; 
+    font-weight: 600;
+    cursor: pointer; 
+    transition: all 0.2s ease;
+}
+
+.btn-exportar:hover { 
+    background-color: var(--text-main); 
+    color: #fff; 
+    border-color: var(--text-main);
+}
+
+/* Alertas */
+.alert { 
+    padding: 12px 16px 12px 50px;
+    margin: 10px 0; 
+    border-radius: 10px; 
+    font-size: 13px; 
+    line-height: 1.5;
+    border-left: 4px solid var(--neutral-grey); 
+    background: #fff; 
+    box-shadow: var(--shadow-sm);
+    position: relative;
+}
+
+.alert strong {
+    display: none; /* Oculta o texto redundante "Aviso:" gerado pelo JS, pois o ícone já identifica o tipo */
+}
+
+.alert::before {
+    content: "i";
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--neutral-grey);
+    color: #fff;
+    font-weight: 800;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-style: italic;
+}
+
+.alert-warning { 
+    border-left-color: var(--warning); 
+    background-color: var(--warning-bg); 
+    color: var(--warning-text);
+}
+.alert-warning::before {
+    content: "!";
+    background: var(--warning);
+    font-style: normal;
+}
+
+.alert-danger { 
+    border-left-color: var(--danger); 
+    background-color: var(--danger-bg); 
+    color: var(--danger-text);
+}
+.alert-danger::before {
+    content: "x";
+    background: var(--danger);
+    font-style: normal;
+}
+
+.alert-success { 
+    border-left-color: var(--success); 
+    background-color: var(--success-bg); 
+    color: var(--success-text);
+}
+.alert-success::before {
+    content: "\2713";
+    background: var(--success);
+    font-style: normal;
+}
+
+/* Tabela */
+.table-responsive { 
+    width: 100%; 
+    overflow-x: auto; 
+    margin-top: 16px; 
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    min-width: 600px; 
+    font-size: 13px; 
+}
+
+th, td { 
+    padding: 12px 14px; 
+    border-bottom: 1px solid var(--border-color); 
+    text-align: center; 
+}
+
+th { 
+    background-color: #f8fafc; 
+    color: var(--text-muted); 
+    text-transform: uppercase; 
+    font-size: 11px; 
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: #fafafa;
+}
+
+/* Células Editáveis */
+.celula-horario {
+    font-weight: 600;
+    color: var(--text-main);
+    transition: all 0.15s ease;
+}
+
+.celula-horario:hover {
+    background-color: #f1f5f9 !important;
+    color: var(--primary);
+    border-radius: 6px;
+}
+
+.celula-horario:active {
+    background-color: #e2e8f0 !important;
+}
+
+/* Dropdown Justificativa */
+.select-justificativa { 
+    padding: 6px 10px; 
+    font-size: 12px; 
+    border: 1px solid var(--border-color); 
+    border-radius: 8px; 
+    color: var(--text-main);
+    background-color: #fff;
+    cursor: pointer;
+    outline: none;
+    font-weight: 600;
+    transition: border-color 0.2s;
+}
+
+.select-justificativa:focus {
+    border-color: var(--primary);
+}
+
+/* Badges */
+.badge { 
+    background-color: var(--neutral-grey-bg); 
+    color: var(--neutral-grey); 
+    padding: 4px 10px; 
+    border-radius: 8px; 
+    font-size: 11px; 
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    border: 1px solid var(--border-color);
+}
+
+.bg-secondary {
+    background-color: var(--neutral-grey-bg);
+}
+
+.text-success { 
+    color: var(--success-text) !important; 
+    font-weight: 700; 
+}
+
+.text-danger { 
+    color: var(--danger-text) !important; 
+    font-weight: 700; 
+}
+
+/* Painel Saldo Acumulado */
+.painel-saldo { 
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border: none;
+    border-radius: 16px; 
+    padding: 20px; 
+    text-align: center; 
+    margin-bottom: 20px; 
+    box-shadow: var(--shadow-md); 
+    color: #fff;
+}
+
+.painel-saldo span {
+    color: #94a3b8 !important;
+}
+
+.painel-saldo h3 { 
+    font-size: 32px; 
+    font-weight: 800;
+    margin-top: 8px; 
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Modal LGPD */
+.modal-lgpd-overlay {
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(4px);
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal-lgpd-content {
+    background: #fff;
+    padding: 28px;
+    border-radius: 20px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: var(--shadow-premium);
+    text-align: left;
+    border: 1px solid var(--border-color);
+    /* A animação é disparada via classe adicionada pelo JS ao exibir o modal */
+    animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.modal-lgpd-content h5 { 
+    margin-top: 0; 
+    font-size: 18px; 
+    font-weight: 800;
+    color: var(--text-main); 
+    margin-bottom: 10px;
+}
+
+.modal-lgpd-content p { 
+    font-size: 14px; 
+    color: var(--text-muted); 
+    line-height: 1.6; 
+    margin-bottom: 20px;
+}
+
+.modal-lgpd-content button {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white; 
+    border: none;
+    padding: 12px 20px; 
+    border-radius: 12px; 
+    font-weight: 700;
+    cursor: pointer; 
+    width: 100%; 
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.modal-lgpd-content button:hover {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

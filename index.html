@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponto Eletrônico - Vanilla MVC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/estilo.css">
+</head>
+<body>
+
+    <div id="modalLGPD" class="modal-lgpd-overlay">
+        <div class="modal-lgpd-content">
+            <h5>Consentimento LGPD</h5>
+            <p>Seus dados de ponto ficarão guardados localmente neste navegador pelo período estrito de 1 ano. Após esse prazo, serão permanentemente excluídos.</p>
+            <button type="button" id="btn-aceitar-lgpd">Aceito</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Ponto Eletrônico</h1>
+            <p>Controle de jornada seguro e em conformidade com a CLT</p>
+        </header>
+
+        <div class="card text-center">
+            <p id="txt-data-hora">--/--/---- --:--:--</p>
+            <button id="btn-registrar" class="btn-registrar">REGISTRAR PONTO</button>
+        </div>
+
+        <div id="container-alertas"></div>
+
+        <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 10px; flex-wrap: wrap;">
+                <div class="fw-bold">Marcações do Mês</div>
+                <select id="seletor-mes-ano" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1; font-weight: bold; color: #2c3e50; background-color: #fff; cursor: pointer; min-width: 140px;"></select>
+            </div>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data</th>
+                            <th>1ª Ent.</th>
+                            <th>1ª Saí.</th>
+                            <th>2ª Ent.</th>
+                            <th>2ª Saí.</th>
+                            <th>Saldo</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-ponto"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="painel-saldo">
+            <span class="text-muted small fw-bold" style="text-transform: uppercase;">Saldo Acumulado do Mês</span>
+            <h3 id="saldo-acumulado">00:00</h3>
+        </div>
+
+        <div style="margin-top: 15px;">
+            <button id="btn-exportar" class="btn-exportar">Exportar Relatório (PDF)</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+    
+    <script type="module" src="src/app.js?v=20260628_v4"></script>
+</body>
+</html>
